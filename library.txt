@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Why should we care about Taiwan's nine-in-one elections?
-Body = Analysts say the elections will be watched closely by Beijing, while Taiwan has warned against possible Chinese interference.
+Title = A possible Xi successor is gone as 'death watch' grips Chinese politics
+Body = Chen Jining is an environmental scientist who was touted by some as China's next president. Now he's facing a corruption probe as questions swirl about what Xi Jinping's anti-corruption crackdown means for the country's political future.
 End = true
 
 [LIBRARY RNEWS]
-Title = Zelenskyy says Trump's relationship with Putin like being friends with Hitler
-Body = Kyiv is becoming increasingly frustrated by US President Donald Trump's relationship with Vladimir Putin as it urges allies to stand up to the Russian president.
+Title = PNG sells off power stations donated by Australia [...]
+Body = In announcing the sell-off, Papua New Guinea Prime Minister James Marape says the power stations are putting "financial pressure" on the government.
 End = true
 
 [LIBRARY RNEWS]
-Title = Police link substance release to robbery attempts at concert
-Body = One person has been taken to hospital and 89 have required checks for eye and respiratory irritation after the crowd at a Don Toliver concert was evacuated in Manchester.
+Title = Workers losing their jobs to AI say they're also addicted to using it
+Body = AI has transformed China's entertainment industry, and even those who have lost their jobs to it still find themselves captured by its allure.
 End = true
 
 [LIBRARY RNEWS]
-Title = Official results of New Zealand's national election announced
-Body = New Zealand's incumbent Prime Minister Christopher Luxon will need to secure support from the centrist Opportunity party if he wants to form a new government.
+Title = UN rapporteur Francesca Albanese denied entry at Costa Rica Airport
+Body = The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is pending.
 End = true
 
