@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Taiwan elections: Candidate criticised by China concedes Taipei mayoral race
-Body = Taiwan's ruling party candidate concedes defeat in the Taipei mayoral election as results emerge from local elections across the island's 22 cities and counties.
+Title = Myanmar military bombs wedding, kills displaced civilians, opposition says
+Body = Myanmar's military kills more than 70 people, including children, and wounds dozens of others, in air strikes.
 End = true
 
 [LIBRARY RNEWS]
-Title = Four votes, one treaty and Australia's bid to turn the tide against China
-Body = The Australian government has created calmer waters in the Pacific amid domestic headwinds, with the "permanent contest" against China taking an unexpected turn.
+Title = Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet
+Body = Gadi Eisenkot appears to reject the idea of sharing the Israeli prime ministership with Benjamin Netanyahu after a two-hour meeting between the pair.
 End = true
 
 [LIBRARY RNEWS]
-Title = Woman's eviction and death prompts snap election in Spain
-Body = Prime Minister Pedro Sanchez has called a snap election after failing to get housing relief through parliament, meaning Spaniards are heading to the polls eight months early.
+Title = Socialists ousted from power by conservatives in Spain
+Body = Spain's conservative and far-right parties have ousted Prime Minister Pedro Sánchez's socialists.
 End = true
 
 [LIBRARY RNEWS]
-Title = Israel PM Netanyahu makes unity appeal to rival Eisenkot
-Body = The announcement is the latest sign that Mr Eisenkot may be close to forming an opposition-backed coalition intent on ousting Mr Netanyahu.
+Title = Saudi Arabia says the Yemen war could end tomorrow if Houthis accept plan
+Body = Saudi-led Coalition spokesperson Major General Turki al-Maliki says if the Houthis agree to the road map set by the Yemeni government, the conflict will end almost immediately.
 End = true
 
