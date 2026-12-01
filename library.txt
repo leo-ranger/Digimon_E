@@ -14,17 +14,17 @@ Body = The UK prime minister tells parliament that AI's capabilities "could adva
 End = true
 
 [LIBRARY RNEWS]
-Title = Two men 'sorry' for break-in at Prince William and Princess Kate's home
-Body = The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate.
+Title = Swedish PM reinstated with far-right support after post-election deadlock
+Body = The Swedish parliament votes in a centre-right minority government reliant on the far right, bringing an end to more than two months of post-election deadlock.
 End = true
 
 [LIBRARY RNEWS]
-Title = Russia steps up assault on Ukraine's power grid as winter looms
-Body = Ukraine launches a second night of major drone attacks on Russia's cities as six people are killed on attacks across the two countries.
+Title = US judge pauses firing squad execution of Nidal Hasan
+Body = A federal judge has temporarily halted the execution of former US Army psychiatrist Nidal Hasan, who killed 13 people during a shooting in 2009.
 End = true
 
 [LIBRARY RNEWS]
-Title = At least 24 dead after Myanmar school bus plunges into ravine
-Body = At least 24 people have been killed in Myanmar when a bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine, according to local rescuers.
+Title = Estonia closes land borders with Russia after sabotage attack
+Body = Estonia has closed all five of its road border crossings with Russia in response to an alleged sabotage plot linked to Moscow, leaving Latvia as the only European Union member to have open borders with Russia.
 End = true
 
