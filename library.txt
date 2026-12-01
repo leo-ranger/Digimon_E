@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Myanmar military bombs wedding, kills displaced civilians, opposition says
-Body = Myanmar's military kills more than 70 people, including children, and wounds dozens of others, in air strikes.
+Title = Burnham warns AI at 'tipping point' as he calls for global guardrails
+Body = The UK prime minister tells parliament that AI's capabilities "could advance faster than the ability to oversee and control them", with "potentially significant consequences for harm".
 End = true
 
 [LIBRARY RNEWS]
-Title = Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet
-Body = Gadi Eisenkot appears to reject the idea of sharing the Israeli prime ministership with Benjamin Netanyahu after a two-hour meeting between the pair.
+Title = Two men 'sorry' for break-in at Prince William and Princess Kate's home
+Body = The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate.
 End = true
 
 [LIBRARY RNEWS]
-Title = Socialists ousted from power by conservatives in Spain
-Body = Spain's conservative and far-right parties have ousted Prime Minister Pedro Sánchez's socialists.
+Title = Russia steps up assault on Ukraine's power grid as winter looms
+Body = Ukraine launches a second night of major drone attacks on Russia's cities as six people are killed on attacks across the two countries.
 End = true
 
 [LIBRARY RNEWS]
-Title = Saudi Arabia says the Yemen war could end tomorrow if Houthis accept plan
-Body = Saudi-led Coalition spokesperson Major General Turki al-Maliki says if the Houthis agree to the road map set by the Yemeni government, the conflict will end almost immediately.
+Title = At least 24 dead after Myanmar school bus plunges into ravine
+Body = At least 24 people have been killed in Myanmar when a bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine, according to local rescuers.
 End = true
 
