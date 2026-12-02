@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Burnham warns AI at 'tipping point' as he calls for global guardrails
-Body = The UK prime minister tells parliament that AI's capabilities "could advance faster than the ability to oversee and control them", with "potentially significant consequences for harm".
+Title = UN believes Israel may have committed crimes against humanity in Lebanon
+Body = The UN human rights office says it has "reasonable grounds to believe" Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon.
 End = true
 
 [LIBRARY RNEWS]
-Title = Swedish PM reinstated with far-right support after post-election deadlock
-Body = The Swedish parliament votes in a centre-right minority government reliant on the far right, bringing an end to more than two months of post-election deadlock.
+Title = Israeli settlers attack Catholic churches, Orthodox monastery in West Bank
+Body = Two churches, a priest's car and a monastery are attacked by militant Israeli settlers in West Bank communities, in violence condemned by the IDF and political leaders in Israel.
 End = true
 
 [LIBRARY RNEWS]
-Title = US judge pauses firing squad execution of Nidal Hasan
-Body = A federal judge has temporarily halted the execution of former US Army psychiatrist Nidal Hasan, who killed 13 people during a shooting in 2009.
+Title = US House passes bill to force release of more Epstein files
+Body = The US House of Representatives has passed legislation to compel the release of more files related to late convicted sex offender Jeffrey Epstein.
 End = true
 
 [LIBRARY RNEWS]
-Title = Estonia closes land borders with Russia after sabotage attack
-Body = Estonia has closed all five of its road border crossings with Russia in response to an alleged sabotage plot linked to Moscow, leaving Latvia as the only European Union member to have open borders with Russia.
+Title = Nvidia CEO denies sharing information with Chinese spy during 11-hour questioning
+Body = Jensen Huang has appeared before US House committees as members investigate national security concerns about his affair with an alleged Chinese intelligence asset.
 End = true
 
