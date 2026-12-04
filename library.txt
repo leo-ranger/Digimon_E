@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Nvidia CEO Jensen Huang concedes AI chips being smuggled to China
-Body = US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China.
+Title = Nepal declares dead 'thousands' missing since August floods
+Body = The National Disaster Risk Reduction and Management Authority says 3,915 of the missing, including 623 foreigners from 19 countries, have now been declared dead after completing due legal processes.
 End = true
 
 [LIBRARY RNEWS]
-Title = Russia strikes heart of Kyiv, damaging historic opera house and German embassy
-Body = Ukrainian President Volodymyr Zelenskyy says 10 people have been killed in strikes across Kyiv, accusing Russia of "deliberate, brazen, and vile" terror.
+Title = Nvidia boss accused of lying over alleged Chinese spy affair
+Body = Jensen Huang has appeared before the US Senate Banking Committee in his first public hearing since he was reinstated as Nvidia chief executive.
 End = true
 
 [LIBRARY RNEWS]
-Title = Rubio warns Ukraine war risks spreading beyond its borders
-Body = The US secretary of state says the conflict has been "metastasising" into NATO territory in recent months and the threat "needs to be addressed".
+Title = Consular officials seeking access to Australian detained in Vietnam
+Body = Australian officials in Vietnam are seeking consular access for an Australian local media say has been arrested.
 End = true
 
 [LIBRARY RNEWS]
-Title = Heavy rain floods tents and hospitals in war-battered Gaza
-Body = Heavy rain has flooded thousands of tents in displacement camps in Gaza, prompting renewed pressure on Israel to allow in more shelters and winter supplies.
+Title = Monthly global temperatures breach 2C benchmark for first time
+Body = Last month, global temperatures breached the 2C warming benchmark for the first time since records began.
 End = true
 
