@@ -14,17 +14,17 @@ Body = The National Disaster Risk Reduction and Management Authority says 3,915 
 End = true
 
 [LIBRARY RNEWS]
-Title = Nvidia boss accused of lying over alleged Chinese spy affair
-Body = Jensen Huang has appeared before the US Senate Banking Committee in his first public hearing since he was reinstated as Nvidia chief executive.
+Title = Who is on Donald Trump's list of 63 pardons and commutations?
+Body = Donald Trump's clemency actions in his second term are mainly directed at a mix of friends, allies, high-profile figures and others he believes have been unfairly prosecuted.
 End = true
 
 [LIBRARY RNEWS]
-Title = Consular officials seeking access to Australian detained in Vietnam
-Body = Australian officials in Vietnam are seeking consular access for an Australian local media say has been arrested.
+Title = 'What was the first clue, Sherlock?' Key takeaways from Huang hearing
+Body = From the suspected smuggling of AI chips, to whether he noticed any red flags about a suspected Chinese spy, here is what Jensen Huang was questioned about.
 End = true
 
 [LIBRARY RNEWS]
-Title = Monthly global temperatures breach 2C benchmark for first time
-Body = Last month, global temperatures breached the 2C warming benchmark for the first time since records began.
+Title = What does Israel prefer about Eisenkot? He's not Netanyahu
+Body = Gadi Eisenkot is on the brink of forming the next Israeli government, breaking Benjamin Netanyahu's run as longest-serving prime minister. But will underlying positions of Israel on core issues change with the tide?
 End = true
 
