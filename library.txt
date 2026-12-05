@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Nepal declares dead 'thousands' missing since August floods
-Body = The National Disaster Risk Reduction and Management Authority says 3,915 of the missing, including 623 foreigners from 19 countries, have now been declared dead after completing due legal processes.
+Title = Trump defends Huang after Nvidia CEO's bruising Congress grilling
+Body = Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.
 End = true
 
 [LIBRARY RNEWS]
-Title = Who is on Donald Trump's list of 63 pardons and commutations?
-Body = Donald Trump's clemency actions in his second term are mainly directed at a mix of friends, allies, high-profile figures and others he believes have been unfairly prosecuted.
+Title = UK and France accuse Russia of stooping to 'new low' over 'fake' transcript
+Body = The alleged transcript purports to show French President Emmanuel Macron and UK Prime Minister Andy Burnham seeking to prolong the war in Ukraine for years.
 End = true
 
 [LIBRARY RNEWS]
-Title = 'What was the first clue, Sherlock?' Key takeaways from Huang hearing
-Body = From the suspected smuggling of AI chips, to whether he noticed any red flags about a suspected Chinese spy, here is what Jensen Huang was questioned about.
+Title = At least 62 killed in riots in Indonesia's Papua region
+Body = Two have been arrested following riots that have killed scores of people in several regions of Papua, Indonesia,.
 End = true
 
 [LIBRARY RNEWS]
-Title = What does Israel prefer about Eisenkot? He's not Netanyahu
-Body = Gadi Eisenkot is on the brink of forming the next Israeli government, breaking Benjamin Netanyahu's run as longest-serving prime minister. But will underlying positions of Israel on core issues change with the tide?
+Title = Five dead in incident at Russian nuclear centre, authorities say
+Body = Russian authorities say five people have died in an emergency incident that ignited a fire at a nuclear research centre south-east of Moscow.
 End = true
 
