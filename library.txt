@@ -9,6 +9,16 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Teenagers arrested over alleged brutal murder of Indonesian student
+Body = The alleged killing of a student by her peers sparks an outpouring of grief and nights of unrest on the streets in the East Java city of Malang.
+End = true
+
+[LIBRARY RNEWS]
+Title = US fighter pilot rescued after crashing over Strait of Hormuz
+Body = A US pilot has been rescued after crashing an F-16 fighter jet over the Strait of Hormuz, as officials work to determine the cause of the crash.
+End = true
+
+[LIBRARY RNEWS]
 Title = Trump defends Huang after Nvidia CEO's bruising Congress grilling
 Body = Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.
 End = true
@@ -16,15 +26,5 @@ End = true
 [LIBRARY RNEWS]
 Title = UK and France accuse Russia of stooping to 'new low' over 'fake' transcript
 Body = The alleged transcript purports to show French President Emmanuel Macron and UK Prime Minister Andy Burnham seeking to prolong the war in Ukraine for years.
-End = true
-
-[LIBRARY RNEWS]
-Title = At least 62 killed in riots in Indonesia's Papua region
-Body = Two have been arrested following riots that have killed scores of people in several regions of Papua, Indonesia,.
-End = true
-
-[LIBRARY RNEWS]
-Title = Five dead in incident at Russian nuclear centre, authorities say
-Body = Russian authorities say five people have died in an emergency incident that ignited a fire at a nuclear research centre south-east of Moscow.
 End = true
 
