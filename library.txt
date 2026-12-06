@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = China tunnel fire kills 26 people after dozens trapped
-Body = A fire in a tunnel in southeastern China has killed 26 people, most of them on a bus trapped behind a burning truck, Chinese state media report.
+Title = Identity revealed of Australian killed in siege at Pakistan mine
+Body = A Queensland MP has named Shane Hudson as the Australian killed after being taken hostage by militants. Foreign Minister Penny Wong says the government is still trying to contact rescued Australians.
 End = true
 
 [LIBRARY RNEWS]
-Title = This Pacific country will now require certain travellers to provide a HIV test
-Body = People travelling via Fiji to the Pacific nation of Naoero (formerly Nauru) will need more than just a passport to gain entry upon arrival.
+Title = Fort Hood shooter Nidal Hasan executed by firing squad
+Body = US Army spokesperson says a firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.
 End = true
 
 [LIBRARY RNEWS]
-Title = Teenagers arrested over alleged brutal murder of Indonesian student
-Body = The alleged killing of a student by her peers sparks an outpouring of grief and nights of unrest on the streets in the East Java city of Malang.
+Title = British spy chief warns AI could have 'catastrophic risks'
+Body = The chief of MI6 says the world must prepare for a period of "broad, complex cyber disruption", warning AI threatens to undermine global defences if development is left unchecked.
 End = true
 
 [LIBRARY RNEWS]
-Title = Nvidia chief said 'don't recall, don't know' over 250 times in grilling
-Body = A nearly 300-page transcript of Nvidia chief executive Jensen Huang's private interview with US lawmakers has revealed his inability to recall key details of his sex scandal with an alleged Chinese spy.
+Title = Mangione pens apology letter to CEO's family, asks judge for 25-year sentence
+Body = Luigi Mangione said he was "certainly not a hero" in a court filing as his lawyers argued against a life sentence for the fatal shooting of UnitedHealthcare CEO Brian Thompson in 2024.
 End = true
 
