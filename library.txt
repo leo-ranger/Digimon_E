@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = China tunnel fire kills 26 people after dozens trapped
+Body = A fire in a tunnel in southeastern China has killed 26 people, most of them on a bus trapped behind a burning truck, Chinese state media report.
+End = true
+
+[LIBRARY RNEWS]
+Title = This Pacific country will now require certain travellers to provide a HIV test
+Body = People travelling via Fiji to the Pacific nation of Naoero (formerly Nauru) will need more than just a passport to gain entry upon arrival.
+End = true
+
+[LIBRARY RNEWS]
 Title = Teenagers arrested over alleged brutal murder of Indonesian student
 Body = The alleged killing of a student by her peers sparks an outpouring of grief and nights of unrest on the streets in the East Java city of Malang.
 End = true
 
 [LIBRARY RNEWS]
-Title = US fighter pilot rescued after crashing over Strait of Hormuz
-Body = A US pilot has been rescued after crashing an F-16 fighter jet over the Strait of Hormuz, as officials work to determine the cause of the crash.
-End = true
-
-[LIBRARY RNEWS]
-Title = Trump defends Huang after Nvidia CEO's bruising Congress grilling
-Body = Donald Trump has again thrown his support behind Jensen Huang, the day after the Nvidia boss was publicly grilled for jeopardising US national security.
-End = true
-
-[LIBRARY RNEWS]
-Title = UK and France accuse Russia of stooping to 'new low' over 'fake' transcript
-Body = The alleged transcript purports to show French President Emmanuel Macron and UK Prime Minister Andy Burnham seeking to prolong the war in Ukraine for years.
+Title = Nvidia chief said 'don't recall, don't know' over 250 times in grilling
+Body = A nearly 300-page transcript of Nvidia chief executive Jensen Huang's private interview with US lawmakers has revealed his inability to recall key details of his sex scandal with an alleged Chinese spy.
 End = true
 
