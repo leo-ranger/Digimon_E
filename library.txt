@@ -14,17 +14,17 @@ Body = The bodies of an Australian man and two South Africans killed in the atta
 End = true
 
 [LIBRARY RNEWS]
-Title = First stunning photos from NASA's 'next great observatory' released — as it happened
-Body = The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. As it happened.
+Title = Japanese residents suing over data centre built 11m from their home
+Body = Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.
+End = true
+
+[LIBRARY RNEWS]
+Title = New Banksy graffiti pays tribute to Michael Caine [...]
+Body = The simple caricature features a U-shaped nose spray-painted on a brick wall below surveillance cameras and a horizontal line rising slightly in Caine's signature smirk.
 End = true
 
 [LIBRARY RNEWS]
 Title = Search for missing Malaysia Airlines flight MH370 resumes
 Body = More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.
-End = true
-
-[LIBRARY RNEWS]
-Title = Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks
-Body = The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.
 End = true
 
