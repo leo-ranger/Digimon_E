@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Concerns that mining is behind rare rhinos' proposed relocation
-Body = Only an estimated 50 Javan rhinos remain in the world, all living in a single national park in Indonesia. A proposal to relocate some of them has sparked a political controversy.
+Title = Militant group blames Pakistani army for death of Australian man
+Body = The bodies of an Australian man and two South Africans killed in the attack have begun the repatriation process, Pakistan authorities say.
 End = true
 
 [LIBRARY RNEWS]
-Title = 'Incorrect targeting' by US military caused F-16 fighter's Middle East crash
-Body = An F-16 jet fighter that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.
+Title = First stunning photos from NASA's 'next great observatory' released — as it happened
+Body = The refurbished former spy satellite, named after a trailblazing American astronomer, has been taking extraordinarily detailed, wide-angle pictures of the universe since being launched in August. As it happened.
 End = true
 
 [LIBRARY RNEWS]
-Title = Eisenkot says he can form new Israeli government [...]
-Body = Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.
+Title = Search for missing Malaysia Airlines flight MH370 resumes
+Body = More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.
 End = true
 
 [LIBRARY RNEWS]
-Title = Hamas armed wing leader killed in Israeli strike on Gaza
-Body = Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.
+Title = Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks
+Body = The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.
 End = true
 
