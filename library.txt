@@ -14,17 +14,17 @@ Body = Video shows smoke and damage at the 300-metre tall Kingdom Tower in Riyad
 End = true
 
 [LIBRARY RNEWS]
+Title = Iran declares one-day shutdown as war strains energy supplies
+Body = Iran has shutdown its government amid energy supply concerns, as the US claims their campaign of "economic asphyxiation" is working.
+End = true
+
+[LIBRARY RNEWS]
+Title = Andrew Tate charged with four child sex offences in UK
+Body = Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
+End = true
+
+[LIBRARY RNEWS]
 Title = Rubio rejects talk of State Department exit to prepare presidential run
 Body = After the Republicans' brutal defeat in the US midterms, reports have been circulating that the US Secretary of State was mulling a 2028 presidential bid.
-End = true
-
-[LIBRARY RNEWS]
-Title = US Federal Reserve raises rates by a quarter of a percentage point
-Body = An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.
-End = true
-
-[LIBRARY RNEWS]
-Title = Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot
-Body = The support of the United Torah Judaism faction lends extra support to Gadi Eisenkot in his bid to oust Benjamin Netanyahu from the prime ministership.
 End = true
 
