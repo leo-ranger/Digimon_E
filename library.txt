@@ -19,12 +19,12 @@ Body = Even as a vote in the Israeli Knesset forces Benjamin Netanyahu out of th
 End = true
 
 [LIBRARY RNEWS]
-Title = Thomas Markle pleads not guilty to possessing child sex abuse material
-Body = The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.
+Title = Putin says he will bolster military assets on Russia's border with Europe
+Body = Russian President Vladimir Putin says his country will deploy additional military resources in its Kaliningrad exclave, amid rising tensions between the Kremlin and European nations.
 End = true
 
 [LIBRARY RNEWS]
-Title = Judge rejects Mangione's double jeopardy claims, allowing state murder trial
-Body = Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.
+Title = Thomas Markle pleads not guilty to possessing child sex abuse material
+Body = The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.
 End = true
 
