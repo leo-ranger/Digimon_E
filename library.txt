@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Houthi drones repeatedly target Saudi skyscrapers in Riyadh
-Body = Video shows smoke and damage at the 300-metre tall Kingdom Tower in Riyadh, with 13 injuries reported.
+Title = Israeli parliament backs new Eisenkot government, ending Netanyahu rule
+Body = Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.
 End = true
 
 [LIBRARY RNEWS]
-Title = Iran declares one-day shutdown as war strains energy supplies
-Body = Iran has shutdown its government amid energy supply concerns, as the US claims their campaign of "economic asphyxiation" is working.
+Title = Political end for Netanyahu, Israel's architect of 'permanent conflict'
+Body = Even as a vote in the Israeli Knesset forces Benjamin Netanyahu out of the prime ministership, few in Israel seem to believe he is truly finished.
 End = true
 
 [LIBRARY RNEWS]
-Title = Andrew Tate charged with four child sex offences in UK
-Body = Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.
+Title = Thomas Markle pleads not guilty to possessing child sex abuse material
+Body = The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.
 End = true
 
 [LIBRARY RNEWS]
-Title = Rubio rejects talk of State Department exit to prepare presidential run
-Body = After the Republicans' brutal defeat in the US midterms, reports have been circulating that the US Secretary of State was mulling a 2028 presidential bid.
+Title = Judge rejects Mangione's double jeopardy claims, allowing state murder trial
+Body = Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.
 End = true
 
