@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Israeli parliament backs new Eisenkot government, ending Netanyahu rule
-Body = Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.
+Title = Eisenkot under pressure after forming coalition government
+Body = New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
 End = true
 
 [LIBRARY RNEWS]
-Title = Political end for Netanyahu, Israel's architect of 'permanent conflict'
-Body = Even as a vote in the Israeli Knesset forces Benjamin Netanyahu out of the prime ministership, few in Israel seem to believe he is truly finished.
+Title = Prince Harry's and Meghan's passports leaked in data breach
+Body = The UK has said it is urgently investigating a potential breach of British nationals' data including Prince Harry's passport.
 End = true
 
 [LIBRARY RNEWS]
-Title = Putin says he will bolster military assets on Russia's border with Europe
-Body = Russian President Vladimir Putin says his country will deploy additional military resources in its Kaliningrad exclave, amid rising tensions between the Kremlin and European nations.
+Title = Indonesia elects new vice-president in a sign of reconfiguring power
+Body = Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies.
 End = true
 
 [LIBRARY RNEWS]
-Title = Thomas Markle pleads not guilty to possessing child sex abuse material
-Body = The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.
+Title = Punch the abandoned baby monkey dies, Japanese zoo says
+Body = The Japanese macaque had become an international sensation this year as he was rarely seen without a stuffed orangutan toy.
 End = true
 
