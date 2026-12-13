@@ -9,13 +9,13 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Eisenkot under pressure after forming coalition government
-Body = New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
+Title = With a shot at the presidency, why did AOC pick the Senate?
+Body = The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
 End = true
 
 [LIBRARY RNEWS]
-Title = Belgian government collapses as PM resigns over budget deadlock
-Body = Belgium's royal palace has confirmed Bart De Wever tendered his resignation over budget negotiations.
+Title = Eisenkot under pressure after forming coalition government
+Body = New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
 End = true
 
 [LIBRARY RNEWS]
@@ -24,7 +24,7 @@ Body = Serbia has declared three days of mourning after a series of blasts at an
 End = true
 
 [LIBRARY RNEWS]
-Title = Tears, prayers as fans gather to mourn Punch the monkey
-Body = Dozens of people have brought bouquets of flowers, apples and other offerings to commemorate the beloved macaque.
+Title = Belgian government collapses as PM resigns over budget deadlock
+Body = Belgium's royal palace has confirmed Bart De Wever tendered his resignation over budget negotiations.
 End = true
 
