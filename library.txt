@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = With a shot at the presidency, why did AOC pick the Senate?
-Body = The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?
+Title = Could Australia learn from Korea's approach to commercial data breaches?
+Body = Australia can learn from measures other countries are taking against weak data protection as it looks to strengthen its cybersecurity, analysts say.
 End = true
 
 [LIBRARY RNEWS]
-Title = Eisenkot under pressure after forming coalition government
-Body = New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.
+Title = US rallies honour Chinese chef killed in NYC subway attack
+Body = Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.
 End = true
 
 [LIBRARY RNEWS]
-Title = Serbia mourns after 11 people die in explosives factory blasts
-Body = Serbia has declared three days of mourning after a series of blasts at an explosives plant killed 11 people and injured 1,700 more.
+Title = Why Malaysian influencers are filming and confronting refugees
+Body = Amid growing resentment and hostility towards Malaysia's refugee population, "vigilante content" creators are posting videos of themselves confronting and scolding Rohingya.
 End = true
 
 [LIBRARY RNEWS]
-Title = Belgian government collapses as PM resigns over budget deadlock
-Body = Belgium's royal palace has confirmed Bart De Wever tendered his resignation over budget negotiations.
+Title = Israelis hold rival rallies over Eisenkot's government, 30 arrested in Tel Aviv
+Body = Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netanyahu's time in office.
 End = true
 
