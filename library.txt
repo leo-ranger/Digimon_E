@@ -9,6 +9,16 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers
+Body = A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.
+End = true
+
+[LIBRARY RNEWS]
+Title = Israel's new foreign minister wants a reset, says suffering 'not a weapon'
+Body = Israel's new foreign minister is vowing the country's new government will reset its relationship with the world, insisting the "suffering" of Palestinians in Gaza does not make Israel any safer.
+End = true
+
+[LIBRARY RNEWS]
 Title = Could Australia learn from Korea's approach to commercial data breaches?
 Body = Australia can learn from measures other countries are taking against weak data protection as it looks to strengthen its cybersecurity, analysts say.
 End = true
@@ -16,15 +26,5 @@ End = true
 [LIBRARY RNEWS]
 Title = US rallies honour Chinese chef killed in NYC subway attack
 Body = Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.
-End = true
-
-[LIBRARY RNEWS]
-Title = Why Malaysian influencers are filming and confronting refugees
-Body = Amid growing resentment and hostility towards Malaysia's refugee population, "vigilante content" creators are posting videos of themselves confronting and scolding Rohingya.
-End = true
-
-[LIBRARY RNEWS]
-Title = Israelis hold rival rallies over Eisenkot's government, 30 arrested in Tel Aviv
-Body = Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netanyahu's time in office.
 End = true
 
