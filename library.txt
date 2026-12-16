@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Putin denies Ukraine war an invasion on call to G20 summit
-Body = World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.
+Title = She vowed to return from exile, but Bangladesh's ex-PM faces execution
+Body = The former leader of Bangladesh has vowed to return from exile. But will she?
 End = true
 
 [LIBRARY RNEWS]
-Title = Vietnam's account of Australian man's detention 'full of lies', wife says
-Body = Vietnam has "firmly and categorically" rejected allegations it abducted Melbourne pro-democracy campaigner Hiep Tran from Cambodia and bundled him across the border in September.
+Title = 'Conflict of interest' questions hang over Trump's new trade deal
+Body = Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.
 End = true
 
 [LIBRARY RNEWS]
-Title = Australia faces scrutiny over risk its weapons will be used in Sudan war
-Body = The Australian government is being urged to suspend military exports to the United Arab Emirates, one of its largest weapons markets, over concerns its arms will end up in the hands of militia in Sudan.
+Title = PM hopeful of AI guardrails as Trump and Xi meet [...]
+Body = US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
 End = true
 
 [LIBRARY RNEWS]
-Title = New Israeli government announces inquiry into October 7 attacks
-Body = The inquiry will look into alleged intelligence and security failures that occurred in the lead-up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.
+Title = UK ambassador called Trump 'more angry bird than lame duck' in memo to PM
+Body = Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.
 End = true
 
