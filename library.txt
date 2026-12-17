@@ -9,6 +9,11 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = At Al Shaab camp, the human cost of Yemen's war is laid bare
+Body = The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
+End = true
+
+[LIBRARY RNEWS]
 Title = Israeli strike on UN facility in Syria kills four peacekeepers
 Body = New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
 End = true
@@ -19,12 +24,7 @@ Body = The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Me
 End = true
 
 [LIBRARY RNEWS]
-Title = Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'
-Body = The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
-End = true
-
-[LIBRARY RNEWS]
-Title = Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll
-Body = The US Supreme Court has agreed to review a US$83 million ($129 million) verdict against Donald Trump after a jury concluded that he defamed the writer E Jean Carroll.
+Title = Trump's embrace of Russia at G20 was not welcomed by Europe
+Body = If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
 End = true
 
