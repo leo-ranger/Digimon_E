@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = At Al Shaab camp, the human cost of Yemen's war is laid bare
-Body = The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
+Title = Gaza baby delivered with shrapnel wounds remains in critical condition
+Body = A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
 End = true
 
 [LIBRARY RNEWS]
-Title = Israeli strike on UN facility in Syria kills four peacekeepers
-Body = New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
+Title = UK PM announces plans to scrap centuries-old House of Lords
+Body = The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
 End = true
 
 [LIBRARY RNEWS]
-Title = US states sue AI giants over 'high-risk' models [...]
-Body = The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.
+Title = Philippines Senate convicts vice-president over unexplained wealth
+Body = The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
 End = true
 
 [LIBRARY RNEWS]
-Title = Trump's embrace of Russia at G20 was not welcomed by Europe
-Body = If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
+Title = Japan drops controversial plan to alter strict nuclear weapons ban
+Body = Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.
 End = true
 
