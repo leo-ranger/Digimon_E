@@ -9,8 +9,8 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
-Body = The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
+Title = Luigi Mangione jailed for 35 years for stalking CEO before killing
+Body = Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
 End = true
 
 [LIBRARY RNEWS]
