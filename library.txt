@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = World leaders warn of AI 'catastrophe' within months
-Body = The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
+Title = US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
+Body = The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
 End = true
 
 [LIBRARY RNEWS]
-Title = Gaza baby delivered with shrapnel wounds remains in critical condition
-Body = A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
+Title = UK PM Burnham denies rift with King Charles over House of Lords overhaul
+Body = In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
 End = true
 
 [LIBRARY RNEWS]
-Title = Philippines Senate convicts vice-president over unexplained wealth
-Body = The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
+Title = High in the Himalayas, China's next mega hydro facility takes shape
+Body = Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
 End = true
 
 [LIBRARY RNEWS]
-Title = Republicans chastise Trump's commerce secretary over Nvidia scandal
-Body = Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."
+Title = Researchers plant microphones on seabirds and find fleet of untracked ships
+Body = Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
 End = true
 
