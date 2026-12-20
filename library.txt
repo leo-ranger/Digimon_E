@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Fears AI will crack encryption prompts urgent warning from Microsoft
+Body = It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.
+End = true
+
+[LIBRARY RNEWS]
 Title = Luigi Mangione jailed for 35 years for stalking CEO before killing
 Body = Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
 End = true
 
 [LIBRARY RNEWS]
-Title = UK PM Burnham denies rift with King Charles over House of Lords overhaul
-Body = In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
+Title = US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
+Body = The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
 End = true
 
 [LIBRARY RNEWS]
-Title = High in the Himalayas, China's next mega hydro facility takes shape
-Body = Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
-End = true
-
-[LIBRARY RNEWS]
-Title = Researchers plant microphones on seabirds and find fleet of untracked ships
-Body = Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
+Title = 'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido
+Body = Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.
 End = true
 
