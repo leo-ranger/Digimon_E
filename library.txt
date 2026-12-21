@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Fears AI will crack encryption prompts urgent warning from Microsoft
-Body = It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.
+Title = New Israeli prime minister condemns violent pro-Netanyahu protests
+Body = Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
 End = true
 
 [LIBRARY RNEWS]
-Title = Luigi Mangione jailed for 35 years for stalking CEO before killing
-Body = Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
+Title = Russia behind Serbia's deadly factory blasts, US intelligence finds
+Body = A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.
 End = true
 
 [LIBRARY RNEWS]
-Title = US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
-Body = The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
+Title = Ukraine targets key bridge linking Crimea and Russia with 200 drones
+Body = Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
 End = true
 
 [LIBRARY RNEWS]
-Title = 'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido
-Body = Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.
+Title = Hundreds arrested as France cracks down on cost-of-living protests
+Body = French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
 End = true
 
