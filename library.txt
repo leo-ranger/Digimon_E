@@ -19,12 +19,12 @@ Body = A US intelligence assessment points to Russia’s military intelligence s
 End = true
 
 [LIBRARY RNEWS]
-Title = Ukraine targets key bridge linking Crimea and Russia with 200 drones
-Body = Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.
+Title = Inside the dangerous missions to evacuate Ukraine's civilians
+Body = In Ukraine's frontline cities and towns, humanitarian organisations are coming under "constant attack" from Russia's military.
 End = true
 
 [LIBRARY RNEWS]
-Title = Hundreds arrested as France cracks down on cost-of-living protests
-Body = French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.
+Title = The many enjoyable comedic elements of Burnham's plan to axe House of Lords
+Body = There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
 End = true
 
