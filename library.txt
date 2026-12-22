@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = New Israeli prime minister condemns violent pro-Netanyahu protests
-Body = Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.
+Title = 'All the villages will be deserted': The crisis emptying Greek islands and towns
+Body = Greece's population could drop by as much as 20 per cent by 2050, with the government declaring the situation a "national threat".
+End = true
+
+[LIBRARY RNEWS]
+Title = Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'
+Body = The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.
+End = true
+
+[LIBRARY RNEWS]
+Title = 'Political crisis' hits Malaysia as governing coalition quits
+Body = The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.
 End = true
 
 [LIBRARY RNEWS]
 Title = Russia behind Serbia's deadly factory blasts, US intelligence finds
 Body = A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.
-End = true
-
-[LIBRARY RNEWS]
-Title = Inside the dangerous missions to evacuate Ukraine's civilians
-Body = In Ukraine's frontline cities and towns, humanitarian organisations are coming under "constant attack" from Russia's military.
-End = true
-
-[LIBRARY RNEWS]
-Title = The many enjoyable comedic elements of Burnham's plan to axe House of Lords
-Body = There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.
 End = true
 
