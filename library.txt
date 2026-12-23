@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = India and Afghanistan linked to mine attack in Pakistan that killed Australian
-Body = A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.
+Title = Trump library foundation to buy Red Cross HQ for White House expansion
+Body = US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
 End = true
 
 [LIBRARY RNEWS]
-Title = The tiny part of Russia becoming a rising military threat for Europe
-Body = A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.
+Title = Maradona's doctor and medical team jailed over footballing great's death
+Body = Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
 End = true
 
 [LIBRARY RNEWS]
-Title = Joanne Young praised as 'hero' as 'chemical rapist' ex-husband jailed for life
-Body = British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.
+Title = Spanish court upholds Rubiales conviction for non-consensual World Cup kiss
+Body = Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.
 End = true
 
 [LIBRARY RNEWS]
-Title = OpenAI shuts experiment after agents stage wedding and create 'daughter'
-Body = OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.
+Title = Man found guilty of threatening former prince Andrew Mountbatten-Windsor
+Body = Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".
 End = true
 
