@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = US says trade truce with China extended, but Beijing is silent
+Body = The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
+End = true
+
+[LIBRARY RNEWS]
 Title = Russia pounds Ukraine, hits Red Cross building hours before Christmas truce begins
 Body = Hours after killing at least 19 people in a wave of strikes on Ukrainian cities, Moscow says its holiday ceasefire with Kyiv has begun.
 End = true
 
 [LIBRARY RNEWS]
-Title = What you need to know about MERS virus detected in China
-Body = Cases of the virus have popped up in China for the first time in 11 years, prompting health authorities to investigate.
+Title = A leaked G20 note shows China's true position on Taiwan
+Body = A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
 End = true
 
 [LIBRARY RNEWS]
-Title = NZ mayor vows to stop drinking after threatening reporter, but refuses to resign
-Body = Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.
-End = true
-
-[LIBRARY RNEWS]
-Title = Cyber attacks have put Chinese-developed ARTEX in the spotlight
-Body = Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
+Title = Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries
+Body = Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.
 End = true
 
