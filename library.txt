@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = The US is tightening its grip on AI chips. Here's what it means
+Body = US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
+End = true
+
+[LIBRARY RNEWS]
+Title = Indonesian church leaders raise three-finger salute before Christmas
+Body = Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
+End = true
+
+[LIBRARY RNEWS]
 Title = US says trade truce with China extended, but Beijing is silent
 Body = The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
 End = true
 
 [LIBRARY RNEWS]
-Title = Russia pounds Ukraine, hits Red Cross building hours before Christmas truce begins
-Body = Hours after killing at least 19 people in a wave of strikes on Ukrainian cities, Moscow says its holiday ceasefire with Kyiv has begun.
-End = true
-
-[LIBRARY RNEWS]
-Title = A leaked G20 note shows China's true position on Taiwan
-Body = A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
-End = true
-
-[LIBRARY RNEWS]
-Title = Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries
-Body = Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.
+Title = At least 115 people killed in Congo during days of flooding
+Body = As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
 End = true
 
