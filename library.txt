@@ -9,6 +9,11 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Missile strikes reported in Kyiv moments after Christmas ceasefire
+Body = The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
+End = true
+
+[LIBRARY RNEWS]
 Title = The US is tightening its grip on AI chips. Here's what it means
 Body = US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
 End = true
@@ -21,10 +26,5 @@ End = true
 [LIBRARY RNEWS]
 Title = US says trade truce with China extended, but Beijing is silent
 Body = The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
-End = true
-
-[LIBRARY RNEWS]
-Title = At least 115 people killed in Congo during days of flooding
-Body = As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
 End = true
 
