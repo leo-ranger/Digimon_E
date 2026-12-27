@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Missile strikes reported in Kyiv moments after Christmas ceasefire
-Body = The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
+Title = Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
+Body = One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
+End = true
+
+[LIBRARY RNEWS]
+Title = Congo's deadliest Ebola outbreak surpasses 7,000 deaths
+Body = The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
+End = true
+
+[LIBRARY RNEWS]
+Title = Object shot down likely a Russian cruise missile, Finland says
+Body = Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
 End = true
 
 [LIBRARY RNEWS]
 Title = The US is tightening its grip on AI chips. Here's what it means
 Body = US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
-End = true
-
-[LIBRARY RNEWS]
-Title = Indonesian church leaders raise three-finger salute before Christmas
-Body = Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
-End = true
-
-[LIBRARY RNEWS]
-Title = US says trade truce with China extended, but Beijing is silent
-Body = The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
 End = true
 
