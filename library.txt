@@ -9,6 +9,11 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Israel strikes Lebanon while protesters clash with police in Tel Aviv
+Body = The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
+End = true
+
+[LIBRARY RNEWS]
 Title = Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
 Body = One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
 End = true
@@ -21,10 +26,5 @@ End = true
 [LIBRARY RNEWS]
 Title = Object shot down likely a Russian cruise missile, Finland says
 Body = Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
-End = true
-
-[LIBRARY RNEWS]
-Title = The US is tightening its grip on AI chips. Here's what it means
-Body = US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
 End = true
 
