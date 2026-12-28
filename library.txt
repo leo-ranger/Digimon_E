@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Israel strikes Lebanon while protesters clash with police in Tel Aviv
-Body = The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
+Title = US military repositions key aircraft near Cuba [...]
+Body = The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.
+End = true
+
+[LIBRARY RNEWS]
+Title = Partnered, retired, and still judged for travelling solo
+Body = Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
+End = true
+
+[LIBRARY RNEWS]
+Title = A royal reckoning: The year the House of Windsor looked in the mirror
+Body = Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.
 End = true
 
 [LIBRARY RNEWS]
 Title = Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
 Body = One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
-End = true
-
-[LIBRARY RNEWS]
-Title = Congo's deadliest Ebola outbreak surpasses 7,000 deaths
-Body = The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
-End = true
-
-[LIBRARY RNEWS]
-Title = Object shot down likely a Russian cruise missile, Finland says
-Body = Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
 End = true
 
