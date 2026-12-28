@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = US military repositions key aircraft near Cuba [...]
-Body = The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.
+Title = Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
+Body = The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
 End = true
 
 [LIBRARY RNEWS]
-Title = Partnered, retired, and still judged for travelling solo
-Body = Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
+Title = Five people, seven companies charged over Nvidia chips smuggling
+Body = Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
 End = true
 
 [LIBRARY RNEWS]
-Title = A royal reckoning: The year the House of Windsor looked in the mirror
-Body = Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.
+Title = Cuban president vows 'no surrender' as potential US invasion looms
+Body = Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a US warship off the island's coast.
 End = true
 
 [LIBRARY RNEWS]
-Title = Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
-Body = One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
+Title = Sleepy Canberra postings suddenly urgent as PM navigated a world in upheaval
+Body = Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
 End = true
 
