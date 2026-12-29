@@ -9,6 +9,11 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Experts say US photos of Cuba weapons looked like a 'garage experiment'
+Body = Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
+End = true
+
+[LIBRARY RNEWS]
 Title = Trump says Cuba 'will do as we say' as world reacts to Havana strike
 Body = The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on the Cuban capital, Havana.
 End = true
@@ -21,10 +26,5 @@ End = true
 [LIBRARY RNEWS]
 Title = Trump's actions show rules-based order replaced by law of the jungle
 Body = If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
-End = true
-
-[LIBRARY RNEWS]
-Title = The moments that defined the US's volatile relationship with Cuba
-Body = From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
 End = true
 
