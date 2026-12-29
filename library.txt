@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
-Body = The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
+Title = Trump says Cuba 'will do as we say' as world reacts to Havana strike
+Body = The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on the Cuban capital, Havana.
 End = true
 
 [LIBRARY RNEWS]
-Title = Five people, seven companies charged over Nvidia chips smuggling
-Body = Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
+Title = Why has the US attacked Cuba now? [...]
+Body = The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.
 End = true
 
 [LIBRARY RNEWS]
-Title = Cuban president vows 'no surrender' as potential US invasion looms
-Body = Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a US warship off the island's coast.
+Title = Trump's actions show rules-based order replaced by law of the jungle
+Body = If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
 End = true
 
 [LIBRARY RNEWS]
-Title = Sleepy Canberra postings suddenly urgent as PM navigated a world in upheaval
-Body = Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
+Title = The moments that defined the US's volatile relationship with Cuba
+Body = From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.
 End = true
 
