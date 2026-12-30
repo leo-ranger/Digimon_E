@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = US allies criticise Cuba strike as America points finger at Iran
+Body = The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.
+End = true
+
+[LIBRARY RNEWS]
+Title = Prosecutor casts doubt on Elizabeth Holmes's fraud appeal
+Body = Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
+End = true
+
+[LIBRARY RNEWS]
 Title = Minutes after Trump gave the order, US planes descended on Cuba
 Body = The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
 End = true
 
 [LIBRARY RNEWS]
-Title = Mongolia appoints 11yo boy as new spiritual leader
-Body = In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
-End = true
-
-[LIBRARY RNEWS]
-Title = Experts say US photos of Cuba weapons looked like a 'garage experiment'
-Body = Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
-End = true
-
-[LIBRARY RNEWS]
-Title = Trump's actions show rules-based order replaced by law of the jungle
-Body = If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
+Title = Google says Gemini AI code stolen by hackers in potential world first
+Body = Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.
 End = true
 
