@@ -9,18 +9,18 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Minutes after Trump gave the order, US planes descended on Cuba
+Body = The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.
+End = true
+
+[LIBRARY RNEWS]
+Title = Mongolia appoints 11yo boy as new spiritual leader
+Body = In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.
+End = true
+
+[LIBRARY RNEWS]
 Title = Experts say US photos of Cuba weapons looked like a 'garage experiment'
 Body = Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.
-End = true
-
-[LIBRARY RNEWS]
-Title = Trump says Cuba 'will do as we say' as world reacts to Havana strike
-Body = The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on the Cuban capital, Havana.
-End = true
-
-[LIBRARY RNEWS]
-Title = Why has the US attacked Cuba now? [...]
-Body = The United States has attacked Cuba using military F-35 fighter jets to launch "precision strikes" on a shipyard in the Cuban capital of Havana.
 End = true
 
 [LIBRARY RNEWS]
