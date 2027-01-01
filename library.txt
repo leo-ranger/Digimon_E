@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Iran 'ready for war' as Trump weighs fresh military action
+Body = Oil prices rose 6 per cent following news the US president was considering a return to military action.
+End = true
+
+[LIBRARY RNEWS]
+Title = Ukraine says three people killed during new year truce with Russia
+Body = Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
+End = true
+
+[LIBRARY RNEWS]
+Title = The world welcomes in 2027 with fireworks and celebrations
+Body = From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
+End = true
+
+[LIBRARY RNEWS]
 Title = Why some countries are not waking up to 2027 [...]
 Body = Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
-End = true
-
-[LIBRARY RNEWS]
-Title = UK's 'generational' smoking ban amid a raft of new rules to ring in 2027
-Body = Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
-End = true
-
-[LIBRARY RNEWS]
-Title = US bans Chinese cars until at least 2042 [...]
-Body = The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
-End = true
-
-[LIBRARY RNEWS]
-Title = Cuba vows not to 'kneel' before US as Trump touts 'good talks'
-Body = Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
 End = true
 
