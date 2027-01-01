@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
+Title = Why some countries are not waking up to 2027 [...]
+Body = Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
+End = true
+
+[LIBRARY RNEWS]
+Title = UK's 'generational' smoking ban amid a raft of new rules to ring in 2027
+Body = Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.
+End = true
+
+[LIBRARY RNEWS]
+Title = US bans Chinese cars until at least 2042 [...]
+Body = The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.
+End = true
+
+[LIBRARY RNEWS]
 Title = Cuba vows not to 'kneel' before US as Trump touts 'good talks'
 Body = Cuban President Miguel Díaz-Canel delivers a defiant message following US strikes on Havana.
-End = true
-
-[LIBRARY RNEWS]
-Title = Why Trump's attack on Cuba won't yield the same results as Venezuela
-Body = With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?
-End = true
-
-[LIBRARY RNEWS]
-Title = US allies criticise Cuba strike as America points finger at Iran
-Body = The Trump administration is under pressure to produce evidence of the "direct threat" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.
-End = true
-
-[LIBRARY RNEWS]
-Title = Prosecutor casts doubt on Elizabeth Holmes's fraud appeal
-Body = Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.
 End = true
 
