@@ -9,22 +9,22 @@ Body = Network turbulence detected across the eastern sector.
 End = true
 
 [LIBRARY RNEWS]
-Title = Iran 'ready for war' as Trump weighs fresh military action
-Body = Oil prices rose 6 per cent following news the US president was considering a return to military action.
+Title = Woman and child among 18 killed in Gaza strikes, officials say
+Body = Near-daily Israeli attacks in Gaza have continued since Israeli Prime Minister Gadi Eisenkot took office on December 10.
+End = true
+
+[LIBRARY RNEWS]
+Title = Taiwan urges peace as Xi pushes reunification in new year address
+Body = Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.
+End = true
+
+[LIBRARY RNEWS]
+Title = 'I've never been able to buy a toy': Cuban mother despairs for kids' future
+Body = In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.
 End = true
 
 [LIBRARY RNEWS]
 Title = Ukraine says three people killed during new year truce with Russia
 Body = Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.
-End = true
-
-[LIBRARY RNEWS]
-Title = The world welcomes in 2027 with fireworks and celebrations
-Body = From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.
-End = true
-
-[LIBRARY RNEWS]
-Title = Why some countries are not waking up to 2027 [...]
-Body = Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?
 End = true
 
